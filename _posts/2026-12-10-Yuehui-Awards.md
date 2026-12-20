@@ -21,3 +21,5 @@ Dr. Yue's research focuses on how interactions among different cell types in the
 Her doctoral research, supervised by Prof. Mao Chuanbin in CUHK's Department of Biomedical Engineering, identified two peptides that were co-displayed on a single filamentous bacteriophage and slowed melanoma growth in mice. The findings were published in Nature Nanotechnology.
 
 Congratulations, Dr. Yue, on this well-deserved recognition. We wish you continued success in your pioneering research.
+
+Check the following link for more information: https://www3.sbs.cuhk.edu.hk/en/news/dr-yue-hui-wins-rgc-junior-research-fellow-scheme-award-2026-27/
