@@ -10,8 +10,8 @@ We are delighted to share that Prof. Alfred Sze-Lok Cheng, Professor and Chief o
 
 Cancer Grand Challenges is a global research initiative from Cancer Research UK (CRUK) that identifies some of the toughest challenges in cancer research and empowers global, interdisciplinary teams to take them on. Across five rounds, CGCs have invested over US$624 million in 21 global teams addressing 18 challenges, demonstrating the power of international team science to tackle problems beyond the scope of traditional funding mechanisms.
 
-<p align="center" width="90%">
-    <img width="90" src="https://github.com/ACLab-Bioinfo/aclabwebsite_figbed/blob/main/News/2026/2026_Cancer_Grand.jpg?raw=true">
+<p align="center" width="70%">
+  <img width="70" src="https://github.com/ACLab-Bioinfo/aclabwebsite_figbed/blob/main/News/2026/2026_Cancer_Grand.jpg?raw=true">
 </p>
 
 At the think tank, Prof. Cheng contributed to identifying the challenge on "Liver cancer as a regional priority". This challenge will help shape the next round of Cancer Grand Challenges, which is expected to be announced in March 2027. Liver cancer is a major health burden in Hong Kong and across Asia, and we are proud that our laboratory's expertise is helping to inform international research priorities in this area.
