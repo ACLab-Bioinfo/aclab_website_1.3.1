@@ -10,7 +10,7 @@ We are delighted to share that a recent study led by Prof. Alfred Sze-Lok Cheng,
 
 The study, published in Cancer Cell, shows that anti-PD-1 therapy works by blocking checkpoint proteins on immune cells, but cancers can exploit these proteins to suppress immune attacks. Our laboratory identified how a specific subtype of macrophages, known as TREM2-positive lipid-associated macrophages (TREM2+ LAMs), helps tumours survive such treatment. Within liver tumours, these macrophages clear apoptotic cells and recycle fatty acids, which they deliver to surviving cancer cells through extracellular vesicles. The transferred lipids alter gene activity in the tumour cells, helping them resist immune attack.
 
-<p align="center" width="70%">
+<p class="center">
     <img width="70%" src="https://github.com/ACLab-Bioinfo/aclabwebsite_figbed/blob/main/News/2026/2026_Cancer_cell11.png?raw=true">
 </p>
 
