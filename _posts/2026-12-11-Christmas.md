@@ -10,8 +10,8 @@ On Dec. 11, 2026, members of Prof. Cheng and Prof. Tong's labs gathered together
 
 As we exchanged gifts and good wishes, we also took a moment to reflect on the past year—a year filled with discovery, innovation, and personal growth. We celebrated the accomplishments achieved, the knowledge gained, and the friendships forged. Looking ahead to the year to come, we are filled with optimism and excitement.
 
-<p align="center" width="80%">
-    <img width="80" src="https://github.com/ACLab-Bioinfo/aclabwebsite_figbed/blob/main/News/2026/2026_Christmas2.jpg?raw=true">
+<p align="center" width="90%">
+    <img width="90" src="https://github.com/ACLab-Bioinfo/aclabwebsite_figbed/blob/main/News/2026/2026_Christmas2.jpg?raw=true">
 </p>
 
 May the holiday season be a time of celebration, reflection, and gratitude, and may the upcoming year bring abundant opportunities, breakthroughs, and fulfillment. Merry Christmas and a Happy New Year to all!
